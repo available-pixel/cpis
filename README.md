@@ -89,20 +89,16 @@ cpis/
 ## 📸 Screenshots
 
 ### 🏠 Submit Report Page
-
-![Submit Report](screenshots/screenshot1.png)
+![Submit Report](screenshots/submit_report.png)
 
 ### 📊 Dashboard Overview
-
-![Dashboard](screenshots/screenshot2.png)
+![Dashboard](screenshots/dashboard.png)
 
 ### 🧠 AI Insights
-
-![Insights](screenshots/screenshot3.png)
+![Insights](screenshots/insights.png)
 
 ### ⚙️ Admin Panel
-
-![Admin](screenshots/screenshot4.png)
+![Admin](screenshots/admin_panel.png)
 
 ---
 
