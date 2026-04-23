@@ -1,3 +1,7 @@
+# =========================
+# 1. IMPORTS
+# =========================
+import nltk
 import streamlit as st
 import os
 import plotly.express as px
@@ -15,15 +19,23 @@ from core.insights import generate_insights
 
 
 # =========================
-# 🔧 SYSTEM INIT
+# 2. NLP SETUP
 # =========================
-initialize_storage()
+try:
+    nltk.data.find("tokenizers/punkt")
+except LookupError:
+    nltk.download("punkt", quiet=True)
 
+
+# =========================
+# 3. APP CONFIG (ONLY ONCE)
+# =========================
 st.set_page_config(
-    page_title="CPIS",
+    page_title="CPIS Command Center",
     layout="wide"
 )
 
+initialize_storage()
 
 # =========================
 # 🌸 ROSE THEME (LEVEL 4 UI)
