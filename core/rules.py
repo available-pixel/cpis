@@ -1,0 +1,71 @@
+# =========================
+# 🚨 URGENT SIGNALS
+# =========================
+URGENT_PHRASES = [
+    "life threatening",
+    "in danger",
+    "no help available",
+    "serious injury",
+    "people are dying",
+    "emergency situation",
+    "urgent assistance needed",
+    "critical condition",
+    "hospital shortage",
+    "ambulance delay",
+    "fire outbreak",
+    "violent attack",
+    "armed robbery",
+    "security threat",
+    "collapse of building",
+    "natural disaster",
+    "flooding everywhere",
+    "earthquake damage",
+    "medical emergency",
+    "no emergency response",
+    "police not responding",
+    "chaos in the area",
+    "riot situation",
+    "explosion reported",
+    "danger to students",
+    "danger to citizens",
+    "unsafe environment",
+    "high risk situation",
+    "immediate intervention required",
+    "life at risk"
+]
+
+# =========================
+# ⚠️ NEGATIVE SIGNALS
+# =========================
+NEGATIVE_PHRASES = [
+    "lack of",
+    "not enough",
+    "no access to",
+    "missing resources",
+    "poor quality",
+    "very bad condition",
+    "broken system",
+    "unfair treatment",
+    "delayed service",
+    "insufficient support",
+    "no funding",
+    "underdeveloped",
+    "poor infrastructure",
+    "lack of teachers",
+    "lack of materials",
+    "lack of equipment",
+    "no electricity",
+    "no clean water",
+    "frequent outages",
+    "bad management",
+    "inefficient system",
+    "corruption issues",
+    "low performance",
+    "student suffering",
+    "teacher shortage",
+    "overcrowded classrooms",
+    "bad healthcare",
+    "limited access",
+    "high cost burden",
+    "unavailable services"
+]
